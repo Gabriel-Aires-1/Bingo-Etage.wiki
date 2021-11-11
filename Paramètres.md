@@ -1,5 +1,7 @@
 La fenêtre des paramètres permet de modifier le fonctionnement ou l'affichage de l'application :
 
+<img src="https://github.com/Gabriel-Aires-1/Bingo-Etage/blob/master/blob/main/img/wiki/parametres.png" width="300">
+
 1. **Votre nom** <br />
 Un nom d'utilisateur peut être renseigné pour obtenir des grilles personnalisées. **Deux noms d'utilisateur identiques (ou non-définis) produiront les mêmes grilles pour un jour donné.** Il est donc recommandé d'indiquer un nom unique.
 2. **Choix du thème** <br />
