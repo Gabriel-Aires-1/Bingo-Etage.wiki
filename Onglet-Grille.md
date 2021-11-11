@@ -3,7 +3,10 @@ Lors du démarrage de l'application, le jour sélectionné est le jour courant.
 
 Cet onglet est composé de plusieurs éléments mis en avant sur les images associées et décrits ci-dessous. Cet onglet dispose de deux "modes" : édition et consultation (voir éléments numéros 4 et 5).
 
-Les éléments composant cet onglet sont les suivants :
+Les éléments composant cet onglet sont les suivants : <br />
+<img src="https://github.com/Gabriel-Aires-1/Bingo-Etage/blob/master/blob/main/img/wiki/grille_num.png" width="300">
+<img src="https://github.com/Gabriel-Aires-1/Bingo-Etage/blob/master/blob/main/img/wiki/grille_validee_num.png" width="300">
+
 1. **La date de la grille de bingo** <br />
 Indique la date de la grille de bingo affichée. Par défaut il s'agit de la date courante, mais cela peut-être modifié dans l'onglet [Calendrier](https://github.com/Gabriel-Aires-1/Bingo-Etage/wiki/Onglet-Calendrier).
 2. **La grille de bingo** <br />
