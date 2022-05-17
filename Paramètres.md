@@ -15,3 +15,10 @@ Mise à jour
 Permet de vérifier si une mise à jour est disponible pour l'application.
 5. **Fréquence des mises à jour** <br />
 Permet de régler la fréquence des mises à jour automatiques. La vérification des mises à jour est effectuée au démarrage de l'application si une connexion internet est disponible, sauf si la fréquence des mises à jour est "Jamais".
+
+Import/Export de la base de données
+
+4. **Exporter la base de données au format CSV** <br />
+Permet d'exporter la base de données dans un fichier texte au format CSV.
+5. **Importer la base de données depuis le format CSV** <br />
+Permet d'importer la base de données dans un fichier texte au format CSV. Attention, cette action supprime la base de données de l'application pour la remplacer entièrement par celle du fichier choisi.
